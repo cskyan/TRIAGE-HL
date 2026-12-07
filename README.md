@@ -32,6 +32,19 @@ Throughout the examples, replace `...` with your own directories. Use an empty o
 
 The repository includes code and the Expanded split tables. Supply the external datasets, residue features, and trained weights for runs that use them. The quick-start example needs none of these files.
 
+### Dataset downloads
+
+| Dataset | Use in TRIAGE-HL | Data access |
+| --- | --- | --- |
+| RBP400 (author-curated) | Single-protein RNA-site evaluation on the gold and temporal subsets | [Download RBP400](https://zenodo.org/records/21320101/files/RBP400.rar?download=1) from the [authors' Zenodo archive](https://doi.org/10.5281/zenodo.21320101). |
+| RBP400-Expanded (author-curated) | Protein-pair classification with human IntAct positives and curated Negatome negatives | [Download RBP400-Expanded](https://zenodo.org/records/21320101/files/RBP400_Expanded.rar?download=1). The exact TRIAGE-HL splits are [training](data/expanded/train.tsv), [validation](data/expanded/val.tsv), and [test](data/expanded/test.tsv). |
+| DualSurface-RNA (author-curated) | Nucleotide-contact and protein-interface labels for paired protein chains | [Download source structures from RCSB PDB](https://www.rcsb.org/downloads). The processed residue labels and five-fold assignments are study-specific and are not included in this repository. |
+| Bernett gold standard | Independent protein-pair benchmark | [Figshare files, version 3](https://figshare.com/articles/dataset/PPI_prediction_from_sequence_gold_standard_dataset/21591618/3). Use Intra1 for training, Intra0 for validation, and Intra2 for testing. |
+| Docking Benchmark 5.5 (DB5.5) | Structural interfaces for Base pretraining | [Download the DB5.5 structures](https://zenodo.org/records/8318002/files/benchmark5.5.tgz?download=1). |
+| TUnA pair data | Interaction labels for Base training | [Original pair tables and protein sequences](https://github.com/Wang-lab-UCSD/TUnA/tree/main/data/raw/bernett). The Base pipeline uses the Intra0 pairs. |
+
+**Case-study data.** HepG2 knockdown expression counts are available under [GSE157622](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157622), and the lung cell-line expression datasets under [GSE164813](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164813) and [GSE262212](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262212). The HepG2 eCLIP experiments cover [SFPQ](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92193), [HNRNPK](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92089), [QKI](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE91883), [SRSF7](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE91829), and [TIAL1](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE177133). The lung regulons come from the `LC_cancer` example in [RBPreg](https://github.com/ComputationalEpigeneticsLab/RBPreg).
+
 ### Prepare residue features
 
 For feature extraction, install `fair-esm` and use the official ESM-2 650M checkpoint (`esm2_t33_650M_UR50D.pt`). The sequence directory holds one FASTA record per file, named for its protein identifier. Training and evaluation can also read existing feature caches directly.
