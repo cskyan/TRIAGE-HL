@@ -1,0 +1,80 @@
+{
+  "expanded": {
+    "epochs": 30,
+    "patience": 5,
+    "min_delta": 0.0001,
+    "lr": 2e-05,
+    "weight_decay": 0.0001,
+    "accumulate_pairs": 8,
+    "grad_clip": 1.0,
+    "threshold": 0.5,
+    "progress_every": 50,
+    "loss": {
+      "w_triage_pair": 1.0,
+      "w_gate_regularization": 0.02,
+      "w_l2_mil_weak": 0.25,
+      "w_interface_pair_consistency": 0.2,
+      "w_negative_evidence_suppression": 0.1
+    },
+    "seeds": [
+      7,
+      19,
+      23,
+      37,
+      42,
+      66,
+      78
+    ],
+    "modes": [
+      "full",
+      "l1_l2",
+      "l1_l3",
+      "l2_l3",
+      "l1_only",
+      "l2_only",
+      "l3_only"
+    ]
+  },
+  "matched": {
+    "epochs": 30,
+    "patience": 5,
+    "min_delta": 0.0,
+    "lr": 2e-05,
+    "weight_decay": 0.0001,
+    "batch_size": 8,
+    "num_workers": 0,
+    "grad_clip": 1.0,
+    "max_length": 1024,
+    "pos_weight_cap": 20.0,
+    "progress_every": 100
+  },
+  "bernett": {
+    "model": {
+      "d_res_in": 1309,
+      "d_model": 128,
+      "d_pair": 96,
+      "d_chain_in": 0,
+      "n_encoder_layers": 2,
+      "n_cross_layers": 2,
+      "n_heads": 8,
+      "topk": 16,
+      "topm": 64,
+      "dropout": 0.1,
+      "use_coords_geometry": false,
+      "w_triage_pair": 1.0,
+      "w_interface_pair_consistency": 0.2,
+      "w_negative_evidence_suppression": 0.1,
+      "dualsurface_retention": false
+    },
+    "training": {
+      "batch_size": 16,
+      "epochs": 12,
+      "patience": 4,
+      "min_delta": 0.0001,
+      "lr": 0.0002,
+      "weight_decay": 0.0001,
+      "grad_clip": 1.0,
+      "progress_every": 50
+    }
+  }
+}

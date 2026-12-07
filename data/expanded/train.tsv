@@ -1,0 +1,563 @@
+pair_id	protein_A	protein_B	gene_A	gene_B	label	label_status	label_source	intact_record_count	intact_publication	original_rbp400_endpoints	expansion_scope
+Q9H2S9__Q9NQX6	Q9H2S9	Q9NQX6	IKZF4	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+P02751__P14780	P02751	P14780	FN1	MMP9	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O15111__Q96Q05	O15111	Q96Q05	CHUK	TRAPPC9	0	curated_negative	Negatome_stringent	0		0	expanded
+P17844__P31943	P17844	P31943	DDX5	HNRNPH1	1	confirmed_positive	IntAct_positive	2	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+O94907__Q9BQB4	O94907	Q9BQB4	DKK1	SOST	0	curated_negative	Negatome_stringent	0		0	expanded
+Q16891__Q7L311	Q16891	Q7L311	IMMT	ARMCX2	0	curated_negative	Negatome_stringent	0		0	expanded
+P61978__Q14103	P61978	Q14103	HNRNPK	HNRNPD	1	confirmed_positive	IntAct_positive	3	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+Q8TAU0__Q92730	Q8TAU0	Q92730	NKX2-3	RND1	0	curated_negative	Negatome_stringent	0		0	expanded
+O43739__P10276	O43739	P10276	CYTH3	RARA	0	curated_negative	Negatome_stringent	0		0	expanded
+Q5VWX1__Q96MU7	Q5VWX1	Q96MU7	KHDRBS2	YTHDC1	1	confirmed_positive	IntAct_positive	6	imex:IM-23318|pubmed:25416956	2	original_only
+Q13247__Q9NR30	Q13247	Q9NR30	Q13247	DDX21	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P35637__Q04206	P35637	Q04206	FUS	RELA	1	confirmed_positive	IntAct_positive	3	pubmed:32814053|imex:IM-28217|doi:10.1016/j.celrep.2020.108050	2	original_only
+Q68DY1__Q9NQX6	Q68DY1	Q9NQX6	ZNF626	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+Q14498__Q8WXA9	Q14498	Q8WXA9	RBM39	Q8WXA9	1	confirmed_positive	IntAct_positive	3	pubmed:32296183|imex:IM-25472	2	original_only
+P61978__Q08211	P61978	Q08211	HNRNPK	DHX9	1	confirmed_positive	IntAct_positive	2	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+P43004__Q9UJV9	P43004	Q9UJV9	SLC1A2	DDX41	0	curated_negative	Negatome_stringent	0		1	original_anchored
+O75152__P26368	O75152	P26368	O75152	U2AF2	1	confirmed_positive	IntAct_positive	2	imex:IM-30059|pubmed:39251607	2	original_only
+P63244__Q07343	P63244	Q07343	RACK1	PDE4B	0	curated_negative	Negatome_stringent	0		0	expanded
+O75152__Q14151	O75152	Q14151	O75152	Q14151	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O00571__Q9NZI8	O00571	Q9NZI8	DDX3X	IGF2BP1	1	confirmed_positive	IntAct_positive	2	pubmed:19029303|imex:IM-25673	2	original_only
+P26368__Q13838	P26368	Q13838	U2AF2	DDX39B	1	confirmed_positive	IntAct_positive	3	pubmed:32296183|imex:IM-25472	2	original_only
+O14776__Q9UKY1	O14776	Q9UKY1	TCERG1	ZHX1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q13485__Q92793	Q13485	Q92793	SMAD4	CREBBP	0	curated_negative	Negatome_stringent	0		0	expanded
+O75534__Q92499	O75534	Q92499	CSDE1	DDX1	1	confirmed_positive	IntAct_positive	2	pubmed:37316325|imex:IM-30146	2	original_only
+P19174__P31749	P19174	P31749	PLCG1	AKT1	1	confirmed_positive	IntAct_positive	9	pubmed:16525023|mint:MINT-7102476|doi:10.1091/mbc.E05-10-0918	2	original_only
+Q12926__Q96MU7	Q12926	Q96MU7	ELAVL2	YTHDC1	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O14640__Q92574	O14640	Q92574	DVL1	TSC1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q8TAU0__Q9H2S9	Q8TAU0	Q9H2S9	NKX2-3	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P18848__Q9NQX6	P18848	Q9NQX6	ATF4	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+P51693__Q9H213	P51693	Q9H213	APLP1	MAGEH1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q86U42__Q9NR30	Q86U42	Q9NR30	PABPN1	DDX21	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+O15492__P25100	O15492	P25100	RGS16	ADRA1D	0	curated_negative	Negatome_stringent	0		0	expanded
+P61978__Q5VWX1	P61978	Q5VWX1	HNRNPK	KHDRBS2	1	confirmed_positive	IntAct_positive	5	pubmed:16189514|imex:IM-16520|mint:MINT-5217968	2	original_only
+P35240__Q92558	P35240	Q92558	NF2	WASF1	0	curated_negative	Negatome_stringent	0		0	expanded
+P31150__Q92785	P31150	Q92785	GDI1	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+Q8TAU0__Q93096	Q8TAU0	Q93096	NKX2-3	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+P35916__P49765	P35916	P49765	FLT4	VEGFB	0	curated_negative	Negatome_stringent	0		0	expanded
+P43004__Q15050	P43004	Q15050	SLC1A2	RRS1	0	curated_negative	Negatome_stringent	0		0	expanded
+P35968__Q07326	P35968	Q07326	KDR	PIGF	0	curated_negative	Negatome_stringent	0		1	original_anchored
+Q5SZQ8__Q8N6W0	Q5SZQ8	Q8N6W0	CELF3	CELF5	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P07910__Q14151	P07910	Q14151	HNRNPC	Q14151	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O43561__P00533	O43561	P00533	O43561	EGFR	1	confirmed_positive	IntAct_positive	3	pubmed:24658140|imex:IM-23090	2	original_only
+O60506__Q9NR30	O60506	Q9NR30	SYNCRIP	DDX21	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O15492__P35348	O15492	P35348	RGS16	ADRA1A	0	curated_negative	Negatome_stringent	0		0	expanded
+P00747__P05783	P00747	P05783	PLG	KRT18	0	curated_negative	Negatome_stringent	0		0	expanded
+Q16891__Q9UKY1	Q16891	Q9UKY1	IMMT	ZHX1	0	curated_negative	Negatome_stringent	0		0	expanded
+O60506__P08621	O60506	P08621	SYNCRIP	SNRNP70	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P31943__Q08211	P31943	Q08211	HNRNPH1	DHX9	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P00533__P19174	P00533	P19174	EGFR	PLCG1	1	confirmed_positive	IntAct_positive	6	pubmed:16273093|imex:IM-14137|mint:MINT-5218056	2	original_only
+Q12926__Q9Y6M1	Q12926	Q9Y6M1	ELAVL2	IGF2BP2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q9H9Z2__Q9NXG2	Q9H9Z2	Q9NXG2	LIN28A	THUMPD1	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q07955__Q15397	Q07955	Q15397	SRSF1	PUM3	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q6ZNK6__Q9Y4K3	Q6ZNK6	Q9Y4K3	TIFAB	TRAF6	0	curated_negative	Negatome_stringent	0		0	expanded
+O14640__P48729	O14640	P48729	DVL1	CSNK1A1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q16665__Q9Y6K9	Q16665	Q9Y6K9	HIF1A	IKBKG	0	curated_negative	Negatome_stringent	0		0	expanded
+P07196__Q7L311	P07196	Q7L311	NEFL	ARMCX2	0	curated_negative	Negatome_stringent	0		0	expanded
+O14776__Q16891	O14776	Q16891	TCERG1	IMMT	0	curated_negative	Negatome_stringent	0		0	expanded
+P17844__Q9NR30	P17844	Q9NR30	DDX5	DDX21	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+Q92968__Q9Y5Y5	Q92968	Q9Y5Y5	PEX13	PEX16	0	curated_negative	Negatome_stringent	0		0	expanded
+Q8N6W0__Q8TB72	Q8N6W0	Q8TB72	CELF5	PUM2	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P17036__Q92730	P17036	Q92730	ZNF3	RND1	0	curated_negative	Negatome_stringent	0		0	expanded
+P62879__Q9NQX6	P62879	Q9NQX6	GNB2	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+P37023__Q13705	P37023	Q13705	ACVRL1	ACVR2B	0	curated_negative	Negatome_stringent	0		0	expanded
+P04626__P37173	P04626	P37173	ERBB2	TGFBR2	1	confirmed_positive	IntAct_positive	4	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O60812__Q96MU7	O60812	Q96MU7	O60812	YTHDC1	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O60716__P35221	O60716	P35221	CTNND1	CTNNA1	0	curated_negative	Negatome_stringent	0		0	expanded
+P31150__P62879	P31150	P62879	GDI1	GNB2	0	curated_negative	Negatome_stringent	0		0	expanded
+O75175__Q9NQX6	O75175	Q9NQX6	CNOT3	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+P04626__Q9HCU5	P04626	Q9HCU5	ERBB2	PREB	1	confirmed_positive	IntAct_positive	2	pubmed:38884001|imex:IM-30532	2	original_only
+P51149__Q8NEU8	P51149	Q8NEU8	RAB7A	APPL2	0	curated_negative	Negatome_stringent	0		0	expanded
+P61978__Q8WVV9	P61978	Q8WVV9	HNRNPK	HNRNPLL	1	confirmed_positive	IntAct_positive	15	imex:IM-23318|pubmed:25416956	2	original_only
+Q14671__Q8N6W0	Q14671	Q8N6W0	PUM1	CELF5	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P04637__Q01105	P04637	Q01105	TP53	SET	0	curated_negative	Negatome_stringent	0		1	original_anchored
+O60683__Q9Y5Y5	O60683	Q9Y5Y5	PEX10	PEX16	0	curated_negative	Negatome_stringent	0		0	expanded
+P26368__Q15415	P26368	Q15415	U2AF2	Q15415	1	confirmed_positive	IntAct_positive	3	pubmed:32296183|imex:IM-25472	2	original_only
+Q9NQX6__Q9UHR5	Q9NQX6	Q9UHR5	ZNF331	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+P14866__Q08211	P14866	Q08211	HNRNPL	DHX9	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+O00425__Q12926	O00425	Q12926	IGF2BP3	ELAVL2	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P35637__Q13242	P35637	Q13242	FUS	Q13242	1	confirmed_positive	IntAct_positive	2	imex:IM-15364|pubmed:21988832	2	original_only
+P05230__Q86XR8	P05230	Q86XR8	FGF1	CEP57	0	curated_negative	Negatome_stringent	0		0	expanded
+P26196__Q08211	P26196	Q08211	DDX6	DHX9	1	confirmed_positive	IntAct_positive	4	imex:IM-29650|pubmed:26184334	2	original_only
+P07196__P51693	P07196	P51693	NEFL	APLP1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q8TAU0__Q9NQX6	Q8TAU0	Q9NQX6	NKX2-3	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+P35637__Q01844	P35637	Q01844	FUS	EWSR1	1	confirmed_positive	IntAct_positive	5	imex:IM-15364|pubmed:21988832	2	original_only
+Q9NR30__Q9Y6M1	Q9NR30	Q9Y6M1	DDX21	IGF2BP2	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P31150__Q8TAU0	P31150	Q8TAU0	GDI1	NKX2-3	0	curated_negative	Negatome_stringent	0		0	expanded
+P35968__P49763	P35968	P49763	KDR	PGF	0	curated_negative	Negatome_stringent	0		1	original_anchored
+P15692__P35968	P15692	P35968	VEGFA	KDR	1	confirmed_positive	IntAct_positive	15	mint:MINT-5218708|pubmed:16763549|imex:IM-11324	2	original_only
+P61978__Q9NZI8	P61978	Q9NZI8	HNRNPK	IGF2BP1	1	confirmed_positive	IntAct_positive	2	pubmed:19029303|imex:IM-25673	2	original_only
+Q8N2M8__Q8TB72	Q8N2M8	Q8TB72	Q8N2M8	PUM2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P31749__Q15910	P31749	Q15910	AKT1	EZH2	1	confirmed_positive	IntAct_positive	3	pubmed:35512704|imex:IM-29493|doi:10.1016/j.cell.2022.04.014	2	original_only
+P18848__Q9UHR5	P18848	Q9UHR5	ATF4	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+P18848__P62879	P18848	P62879	ATF4	GNB2	0	curated_negative	Negatome_stringent	0		0	expanded
+O15524__Q04206	O15524	Q04206	O15524	RELA	1	confirmed_positive	IntAct_positive	2	pubmed:17183367|imex:IM-11144|mint:MINT-5219492	2	original_only
+P35968__P49765	P35968	P49765	KDR	VEGFB	0	curated_negative	Negatome_stringent	0		1	original_anchored
+O75190__P08670	O75190	P08670	DNAJB6	VIM	0	curated_negative	Negatome_stringent	0		0	expanded
+O43390__Q00839	O43390	Q00839	HNRNPR	HNRNPU	1	confirmed_positive	IntAct_positive	2	pubmed:26496610|imex:IM-24272	2	original_only
+O60506__Q4G0J3	O60506	Q4G0J3	SYNCRIP	LARP7	1	confirmed_positive	IntAct_positive	2	imex:IM-26376|pubmed:18281698	2	original_only
+O60812__O75494	O60812	O75494	O60812	O75494	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O75494__Q8WXA9	O75494	Q8WXA9	O75494	Q8WXA9	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P07196__Q9UKY1	P07196	Q9UKY1	NEFL	ZHX1	0	curated_negative	Negatome_stringent	0		0	expanded
+P26196__Q92841	P26196	Q92841	DDX6	DDX17	1	confirmed_positive	IntAct_positive	4	pubmed:32296183|imex:IM-25472	2	original_only
+O60812__Q12926	O60812	Q12926	O60812	ELAVL2	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q07955__Q8WXA9	Q07955	Q8WXA9	SRSF1	Q8WXA9	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q07955__Q13243	Q07955	Q13243	SRSF1	Q13243	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P24385__Q9UBD5	P24385	Q9UBD5	CCND1	ORC3	0	curated_negative	Negatome_stringent	0		0	expanded
+O00148__Q13838	O00148	Q13838	DDX39A	DDX39B	1	confirmed_positive	IntAct_positive	6	pubmed:14667819|mint:MINT-5216829	2	original_only
+P17948__Q9NRA1	P17948	Q9NRA1	FLT1	PDGFC	0	curated_negative	Negatome_stringent	0		0	expanded
+P35222__P62136	P35222	P62136	CTNNB1	PPP1CA	0	curated_negative	Negatome_stringent	0		0	expanded
+P25100__P41220	P25100	P41220	ADRA1D	RGS2	0	curated_negative	Negatome_stringent	0		0	expanded
+Q13309__Q92574	Q13309	Q92574	SKP2	TSC1	0	curated_negative	Negatome_stringent	0		0	expanded
+O95644__P04637	O95644	P04637	NFATC1	TP53	1	confirmed_positive	IntAct_positive	2	imex:IM-24178|pubmed:25609649	2	original_only
+Q13243__Q9H9Z2	Q13243	Q9H9Z2	Q13243	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O95319__O95758	O95319	O95758	CELF2	O95758	1	confirmed_positive	IntAct_positive	2	pubmed:22575643|mint:MINT-8330056	2	original_only
+Q96Q05__Q9Y6K9	Q96Q05	Q9Y6K9	TRAPPC9	IKBKG	0	curated_negative	Negatome_stringent	0		0	expanded
+O75175__P18848	O75175	P18848	CNOT3	ATF4	0	curated_negative	Negatome_stringent	0		0	expanded
+O43390__P07910	O43390	P07910	HNRNPR	HNRNPC	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q12926__Q8IX01	Q12926	Q8IX01	ELAVL2	SUGP2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P26196__Q15717	P26196	Q15717	DDX6	ELAVL1	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P16520__Q6Y2X3	P16520	Q6Y2X3	GNB3	DNAJC14	0	curated_negative	Negatome_stringent	0		0	expanded
+P20963__Q6PIZ9	P20963	Q6PIZ9	CD247	TRAT1	0	curated_negative	Negatome_stringent	0		0	expanded
+P02751__P06756	P02751	P06756	FN1	ITGAV	1	confirmed_positive	IntAct_positive	4	pubmed:1694173|imex:IM-19205	2	original_only
+P35637__Q15717	P35637	Q15717	FUS	ELAVL1	1	confirmed_positive	IntAct_positive	4	pubmed:27460707|imex:IM-27331	2	original_only
+P31943__P35637	P31943	P35637	HNRNPH1	FUS	1	confirmed_positive	IntAct_positive	4	pubmed:27460707|imex:IM-27331	2	original_only
+P17844__P31749	P17844	P31749	DDX5	AKT1	1	confirmed_positive	IntAct_positive	3	pubmed:20856200|imex:IM-16539	2	original_only
+Q12926__Q9BRL6	Q12926	Q9BRL6	ELAVL2	SRSF8	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P38919__Q13838	P38919	Q13838	EIF4A3	DDX39B	1	confirmed_positive	IntAct_positive	2	pubmed:23084401|imex:IM-18688	2	original_only
+P62873__Q6Y2X3	P62873	Q6Y2X3	GNB1	DNAJC14	0	curated_negative	Negatome_stringent	0		0	expanded
+P19174__P31994	P19174	P31994	PLCG1	FCGR2B	1	confirmed_positive	IntAct_positive	2	imex:IM-11903|pubmed:17474147|mint:MINT-8109998	2	original_only
+Q16629__Q8IX01	Q16629	Q8IX01	SRSF7	SUGP2	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O75190__P14136	O75190	P14136	DNAJB6	GFAP	0	curated_negative	Negatome_stringent	0		0	expanded
+P35637__Q00839	P35637	Q00839	FUS	HNRNPU	1	confirmed_positive	IntAct_positive	5	pubmed:27460707|imex:IM-27331	2	original_only
+P31150__Q9UHR5	P31150	Q9UHR5	GDI1	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+P38919__Q16629	P38919	Q16629	EIF4A3	SRSF7	1	confirmed_positive	IntAct_positive	2	pubmed:23084401|imex:IM-18688	2	original_only
+Q13243__Q8WXA9	Q13243	Q8WXA9	Q13243	Q8WXA9	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P17036__Q9UHR5	P17036	Q9UHR5	ZNF3	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+Q8TAU0__Q92785	Q8TAU0	Q92785	NKX2-3	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+O43561__P09693	O43561	P09693	O43561	CD3G	1	confirmed_positive	IntAct_positive	3	pubmed:32296183|imex:IM-25472	2	original_only
+O75175__Q9H2S9	O75175	Q9H2S9	CNOT3	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P60891__Q92793	P60891	Q92793	PRPS1	CREBBP	0	curated_negative	Negatome_stringent	0		0	expanded
+Q93096__Q9H2S9	Q93096	Q9H2S9	PTP4A1	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+Q92785__Q93096	Q92785	Q93096	DPF2	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q9NZI8__Q9Y6M1	Q9NZI8	Q9Y6M1	IGF2BP1	IGF2BP2	1	confirmed_positive	IntAct_positive	2	pubmed:19029303|imex:IM-25673	2	original_only
+P20338__Q6WKZ4	P20338	Q6WKZ4	RAB4A	RAB11FIP1	0	curated_negative	Negatome_stringent	0		0	expanded
+P11940__P26196	P11940	P26196	PABPC1	DDX6	1	confirmed_positive	IntAct_positive	5	doi:10.1016/j.celrep.2014.05.050|pubmed:24981860|imex:IM-26985	2	original_only
+P04626__Q08881	P04626	Q08881	ERBB2	ITK	1	confirmed_positive	IntAct_positive	2	pubmed:16273093|imex:IM-14137|mint:MINT-5218056	2	original_only
+Q12926__Q14576	Q12926	Q14576	ELAVL2	ELAVL3	1	confirmed_positive	IntAct_positive	4	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q68DY1__Q92730	Q68DY1	Q92730	ZNF626	RND1	0	curated_negative	Negatome_stringent	0		0	expanded
+P21246__Q16891	P21246	Q16891	PTN	IMMT	0	curated_negative	Negatome_stringent	0		0	expanded
+Q68DY1__Q92785	Q68DY1	Q92785	ZNF626	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+O60674__P29597	O60674	P29597	JAK2	TYK2	1	confirmed_positive	IntAct_positive	2	imex:IM-24870|pubmed:26175413	2	original_only
+P07196__Q9P2H0	P07196	Q9P2H0	NEFL	CEP126	0	curated_negative	Negatome_stringent	0		0	expanded
+P35241__Q14185	P35241	Q14185	RDX	DOCK1	0	curated_negative	Negatome_stringent	0		0	expanded
+P04626__Q15717	P04626	Q15717	ERBB2	ELAVL1	1	confirmed_positive	IntAct_positive	2	pubmed:35384245|imex:IM-29494	2	original_only
+P35637__Q92499	P35637	Q92499	FUS	DDX1	1	confirmed_positive	IntAct_positive	2	pubmed:27460707|imex:IM-27331	2	original_only
+P38919__Q07955	P38919	Q07955	EIF4A3	SRSF1	1	confirmed_positive	IntAct_positive	7	pubmed:23084401|imex:IM-18688	2	original_only
+Q8TAU0__Q9UHR5	Q8TAU0	Q9UHR5	NKX2-3	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+P07910__Q9H9Z2	P07910	Q9H9Z2	HNRNPC	LIN28A	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P56589__Q92968	P56589	Q92968	PEX3	PEX13	0	curated_negative	Negatome_stringent	0		0	expanded
+O60683__P56589	O60683	P56589	PEX10	PEX3	0	curated_negative	Negatome_stringent	0		0	expanded
+Q6Y2X3__Q9HAV0	Q6Y2X3	Q9HAV0	DNAJC14	GNB4	0	curated_negative	Negatome_stringent	0		0	expanded
+O60674__P32927	O60674	P32927	JAK2	CSF2RB	1	confirmed_positive	IntAct_positive	4	imex:IM-11911|pubmed:18692472	2	original_only
+O14776__P21246	O14776	P21246	TCERG1	PTN	0	curated_negative	Negatome_stringent	0		0	expanded
+P00533__Q08881	P00533	Q08881	EGFR	ITK	1	confirmed_positive	IntAct_positive	2	pubmed:24658140|imex:IM-23090	2	original_only
+P31273__Q15796	P31273	Q15796	HOXC8	SMAD2	0	curated_negative	Negatome_stringent	0		0	expanded
+Q04656__Q9UJW0	Q04656	Q9UJW0	ATP7A	DCTN4	0	curated_negative	Negatome_stringent	0		0	expanded
+Q13243__Q8IYB3	Q13243	Q8IYB3	Q13243	SRRM1	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O15169__Q13485	O15169	Q13485	AXIN1	SMAD4	0	curated_negative	Negatome_stringent	0		0	expanded
+Q8TDR0__Q9Y4K3	Q8TDR0	Q9Y4K3	TRAF3IP1	TRAF6	0	curated_negative	Negatome_stringent	0		0	expanded
+P11940__Q86U42	P11940	Q86U42	PABPC1	PABPN1	1	confirmed_positive	IntAct_positive	2	pubmed:23665581|doi:10.1038/nsmb.2576|imex:IM-21124	2	original_only
+P62879__Q92730	P62879	Q92730	GNB2	RND1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q00839__Q9NZI8	Q00839	Q9NZI8	HNRNPU	IGF2BP1	1	confirmed_positive	IntAct_positive	7	pubmed:26496610|imex:IM-24272	2	original_only
+Q8N5P1__Q9H9Z2	Q8N5P1	Q9H9Z2	Q8N5P1	LIN28A	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P35637__Q08211	P35637	Q08211	FUS	DHX9	1	confirmed_positive	IntAct_positive	9	pubmed:27460707|imex:IM-27331	2	original_only
+P08621__P63162	P08621	P63162	SNRNP70	SNRPN	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q15329__Q8TAK5	Q15329	Q8TAK5	E2F5	GABPB2	0	curated_negative	Negatome_stringent	0		0	expanded
+P08476__Q04771	P08476	Q04771	INHBA	ACVR1	0	curated_negative	Negatome_stringent	0		0	expanded
+A6NIX2__O60663	A6NIX2	O60663	WTIP	LMX1B	0	curated_negative	Negatome_stringent	0		0	expanded
+P19174__Q5VWX1	P19174	Q5VWX1	PLCG1	KHDRBS2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P54826__Q92934	P54826	Q92934	GAS1	BAD	0	curated_negative	Negatome_stringent	0		0	expanded
+P21246__Q9H213	P21246	Q9H213	PTN	MAGEH1	0	curated_negative	Negatome_stringent	0		0	expanded
+P22681__Q6PIZ9	P22681	Q6PIZ9	CBL	TRAT1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q07955__Q12926	Q07955	Q12926	SRSF1	ELAVL2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O94907__P04628	O94907	P04628	DKK1	WNT1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q68DY1__Q93096	Q68DY1	Q93096	ZNF626	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+P35637__P78332	P35637	P78332	FUS	RBM6	1	confirmed_positive	IntAct_positive	4	pubmed:27460707|imex:IM-27331	2	original_only
+P62879__Q9UHR5	P62879	Q9UHR5	GNB2	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+P08621__Q96MU7	P08621	Q96MU7	SNRNP70	YTHDC1	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O75400__Q9P2H0	O75400	Q9P2H0	PRPF40A	CEP126	0	curated_negative	Negatome_stringent	0		0	expanded
+P04637__P61978	P04637	P61978	TP53	HNRNPK	1	confirmed_positive	IntAct_positive	4	pubmed:21821029|imex:IM-16771|mint:MINT-8200620|doi:10.1016/j.febslet.2011.07.031	2	original_only
+Q8WYQ5__Q92841	Q8WYQ5	Q92841	DGCR8	DDX17	1	confirmed_positive	IntAct_positive	2	imex:IM-22534|pubmed:24581491	2	original_only
+Q9NZI8__Q9UKA9	Q9NZI8	Q9UKA9	IGF2BP1	PTBP2	1	confirmed_positive	IntAct_positive	2	pubmed:19029303|imex:IM-25673	2	original_only
+P04637__P31749	P04637	P31749	TP53	AKT1	1	confirmed_positive	IntAct_positive	2	pubmed:35512704|imex:IM-29493|doi:10.1016/j.cell.2022.04.014	2	original_only
+P18847__Q9UHR5	P18847	Q9UHR5	ATF3	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+O75175__Q92785	O75175	Q92785	CNOT3	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+O75190__P02533	O75190	P02533	DNAJB6	KRT14	0	curated_negative	Negatome_stringent	0		0	expanded
+Q07955__Q13247	Q07955	Q13247	SRSF1	Q13247	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q12933__Q8TDR0	Q12933	Q8TDR0	TRAF2	TRAF3IP1	0	curated_negative	Negatome_stringent	0		0	expanded
+P09429__Q15109	P09429	Q15109	HMGB1	AGER	1	confirmed_positive	IntAct_positive	3	imex:IM-24473|pubmed:24474694	2	original_only
+Q15415__Q96MU7	Q15415	Q96MU7	Q15415	YTHDC1	1	confirmed_positive	IntAct_positive	6	imex:IM-23318|pubmed:25416956	2	original_only
+P01375__P41273	P01375	P41273	TNF	TNFSF9	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P00533__P31943	P00533	P31943	EGFR	HNRNPH1	1	confirmed_positive	IntAct_positive	2	pubmed:15657067	2	original_only
+P26196__Q92499	P26196	Q92499	DDX6	DDX1	1	confirmed_positive	IntAct_positive	2	imex:IM-29650|pubmed:26184334	2	original_only
+Q4G0J3__Q9H9Z2	Q4G0J3	Q9H9Z2	LARP7	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q13247__Q8N5P1	Q13247	Q8N5P1	Q13247	Q8N5P1	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O75494__Q13247	O75494	Q13247	O75494	Q13247	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O43353__Q5XLA6	O43353	Q5XLA6	RIPK2	CARD17P	0	curated_negative	Negatome_stringent	0		0	expanded
+O75525__Q96MU7	O75525	Q96MU7	KHDRBS3	YTHDC1	1	confirmed_positive	IntAct_positive	6	imex:IM-23318|pubmed:25416956	2	original_only
+O60506__Q14103	O60506	Q14103	SYNCRIP	HNRNPD	1	confirmed_positive	IntAct_positive	7	pubmed:12674497	2	original_only
+P62879__Q9H2S9	P62879	Q9H2S9	GNB2	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P00746__P01024	P00746	P01024	CFD	C3	0	curated_negative	Negatome_stringent	0		0	expanded
+O43390__O60506	O43390	O60506	HNRNPR	SYNCRIP	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O60716__P60568	O60716	P60568	CTNND1	IL2	0	curated_negative	Negatome_stringent	0		0	expanded
+P04637__P09429	P04637	P09429	TP53	HMGB1	1	confirmed_positive	IntAct_positive	9	pubmed:9472015|mint:MINT-6547598	2	original_only
+P62879__Q68DY1	P62879	Q68DY1	GNB2	ZNF626	0	curated_negative	Negatome_stringent	0		0	expanded
+O14775__Q6Y2X3	O14775	Q6Y2X3	GNB5	DNAJC14	0	curated_negative	Negatome_stringent	0		0	expanded
+O75175__P31150	O75175	P31150	CNOT3	GDI1	0	curated_negative	Negatome_stringent	0		0	expanded
+O76064__Q15819	O76064	Q15819	RNF8	UBE2V2	0	curated_negative	Negatome_stringent	0		0	expanded
+P17844__P35637	P17844	P35637	DDX5	FUS	1	confirmed_positive	IntAct_positive	5	pubmed:27460707|imex:IM-27331	2	original_only
+Q8N2W9__Q9P2H0	Q8N2W9	Q9P2H0	PIAS4	CEP126	0	curated_negative	Negatome_stringent	0		0	expanded
+Q13243__Q15397	Q13243	Q15397	Q13243	PUM3	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q13239__Q6PIZ9	Q13239	Q6PIZ9	SLA	TRAT1	0	curated_negative	Negatome_stringent	0		0	expanded
+P17036__Q9NQX6	P17036	Q9NQX6	ZNF3	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+P18848__Q9H2S9	P18848	Q9H2S9	ATF4	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+O75400__P07196	O75400	P07196	PRPF40A	NEFL	0	curated_negative	Negatome_stringent	0		0	expanded
+P26368__Q02040	P26368	Q02040	U2AF2	AKAP17A	0	curated_negative	Negatome_stringent	0		1	original_anchored
+P14866__Q12926	P14866	Q12926	HNRNPL	ELAVL2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P00533__Q15109	P00533	Q15109	EGFR	AGER	1	confirmed_positive	IntAct_positive	2	pubmed:16954185|doi:10.1073/pnas.0600362103|imex:IM-23901	2	original_only
+P18847__Q68DY1	P18847	Q68DY1	ATF3	ZNF626	0	curated_negative	Negatome_stringent	0		0	expanded
+Q92730__Q92785	Q92730	Q92785	RND1	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+P51693__Q16891	P51693	Q16891	APLP1	IMMT	0	curated_negative	Negatome_stringent	0		0	expanded
+Q92841__Q96T37	Q92841	Q96T37	DDX17	RBM15	1	confirmed_positive	IntAct_positive	5	imex:IM-23318|pubmed:25416956	2	original_only
+P04637__Q13232	P04637	Q13232	TP53	NME3	0	curated_negative	Negatome_stringent	0		1	original_anchored
+P18847__Q92785	P18847	Q92785	ATF3	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+O15504__P07910	O15504	P07910	NUP42	HNRNPC	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P08621__Q9BRL6	P08621	Q9BRL6	SNRNP70	SRSF8	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q13247__Q8IYB3	Q13247	Q8IYB3	Q13247	SRRM1	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P38919__Q14498	P38919	Q14498	EIF4A3	RBM39	1	confirmed_positive	IntAct_positive	2	pubmed:23084401|imex:IM-18688	2	original_only
+P21246__Q9UKY1	P21246	Q9UKY1	PTN	ZHX1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q7Z3Z4__Q9UPY3	Q7Z3Z4	Q9UPY3	Q7Z3Z4	DICER1	1	confirmed_positive	IntAct_positive	2	pubmed:14749716	2	original_only
+Q16629__Q7L014	Q16629	Q7L014	SRSF7	DDX46	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q14498__Q16629	Q14498	Q16629	RBM39	SRSF7	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O75152__P07910	O75152	P07910	O75152	HNRNPC	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q16254__Q8TAK5	Q16254	Q8TAK5	E2F4	GABPB2	0	curated_negative	Negatome_stringent	0		0	expanded
+O60506__P26196	O60506	P26196	SYNCRIP	DDX6	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+O75175__P18847	O75175	P18847	CNOT3	ATF3	0	curated_negative	Negatome_stringent	0		0	expanded
+O60812__P07910	O60812	P07910	O60812	HNRNPC	1	confirmed_positive	IntAct_positive	6	pubmed:32296183|imex:IM-25472	2	original_only
+P14866__Q9NZI8	P14866	Q9NZI8	HNRNPL	IGF2BP1	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P51693__Q7L311	P51693	Q7L311	APLP1	ARMCX2	0	curated_negative	Negatome_stringent	0		0	expanded
+P08047__Q9Y294	P08047	Q9Y294	SP1	ASF1A	0	curated_negative	Negatome_stringent	0		0	expanded
+P04626__P19174	P04626	P19174	ERBB2	PLCG1	1	confirmed_positive	IntAct_positive	5	pubmed:16273093|imex:IM-14137|mint:MINT-5218056	2	original_only
+O60423__Q3MIR4	O60423	Q3MIR4	ATP8B3	TMEM30B	0	curated_negative	Negatome_stringent	0		0	expanded
+P31943__P52597	P31943	P52597	HNRNPH1	HNRNPF	1	confirmed_positive	IntAct_positive	4	pubmed:32296183|imex:IM-25472	2	original_only
+P11940__Q12926	P11940	Q12926	PABPC1	ELAVL2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P35637__Q14151	P35637	Q14151	FUS	Q14151	1	confirmed_positive	IntAct_positive	2	imex:IM-15364|pubmed:21988832	2	original_only
+O43390__P35637	O43390	P35637	HNRNPR	FUS	1	confirmed_positive	IntAct_positive	2	pubmed:27460707|imex:IM-27331	2	original_only
+P17036__P31150	P17036	P31150	ZNF3	GDI1	0	curated_negative	Negatome_stringent	0		0	expanded
+P01023__P12259	P01023	P12259	A2M	F5	0	curated_negative	Negatome_stringent	0		0	expanded
+Q13838__Q9NR30	Q13838	Q9NR30	DDX39B	DDX21	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P31273__P84022	P31273	P84022	HOXC8	SMAD3	0	curated_negative	Negatome_stringent	0		0	expanded
+Q68DY1__Q9H2S9	Q68DY1	Q9H2S9	ZNF626	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P63244__Q08499	P63244	Q08499	RACK1	PDE4D	0	curated_negative	Negatome_stringent	0		0	expanded
+P00533__P31749	P00533	P31749	EGFR	AKT1	1	confirmed_positive	IntAct_positive	4	pubmed:24658140|imex:IM-23090	2	original_only
+P54826__Q07812	P54826	Q07812	GAS1	BAX	0	curated_negative	Negatome_stringent	0		0	expanded
+O75152__Q14498	O75152	Q14498	O75152	RBM39	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+O75175__P17036	O75175	P17036	CNOT3	ZNF3	0	curated_negative	Negatome_stringent	0		0	expanded
+P26196__Q9BX40	P26196	Q9BX40	DDX6	LSM14B	1	confirmed_positive	IntAct_positive	8	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q15751__Q92574	Q15751	Q92574	HERC1	TSC1	0	curated_negative	Negatome_stringent	0		0	expanded
+P01236__P62937	P01236	P62937	PRL	PPIA	0	curated_negative	Negatome_stringent	0		0	expanded
+Q01844__Q92804	Q01844	Q92804	EWSR1	TAF15	1	confirmed_positive	IntAct_positive	4	pubmed:23975937|imex:IM-21252	2	original_only
+Q92785__Q9NQX6	Q92785	Q9NQX6	DPF2	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+P07910__Q8IX01	P07910	Q8IX01	HNRNPC	SUGP2	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P10809__P35222	P10809	P35222	HSPD1	CTNNB1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q14103__Q9Y6M1	Q14103	Q9Y6M1	HNRNPD	IGF2BP2	1	confirmed_positive	IntAct_positive	5	pubmed:12674497	2	original_only
+O60506__Q12926	O60506	Q12926	SYNCRIP	ELAVL2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O00571__P11940	O00571	P11940	DDX3X	PABPC1	1	confirmed_positive	IntAct_positive	10	pubmed:18596238|imex:IM-17666	2	original_only
+P10144__P14222	P10144	P14222	GZMB	P14222	1	confirmed_positive	IntAct_positive	3	pubmed:11911826|imex:IM-20405	2	original_only
+O75190__P17661	O75190	P17661	DNAJB6	DES	0	curated_negative	Negatome_stringent	0		0	expanded
+P07910__Q12926	P07910	Q12926	HNRNPC	ELAVL2	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O75175__Q68DY1	O75175	Q68DY1	CNOT3	ZNF626	0	curated_negative	Negatome_stringent	0		0	expanded
+Q9NV88__Q9UKF6	Q9NV88	Q9UKF6	INTS9	CPSF3	0	curated_negative	Negatome_stringent	0		0	expanded
+P35590__Q9Y5C1	P35590	Q9Y5C1	TIE1	ANGPTL3	0	curated_negative	Negatome_stringent	0		0	expanded
+O75414__P04637	O75414	P04637	NME6	TP53	0	curated_negative	Negatome_stringent	0		1	original_anchored
+P17948__P35968	P17948	P35968	FLT1	KDR	0	curated_negative	Negatome_stringent	0		1	original_anchored
+Q92730__Q93096	Q92730	Q93096	RND1	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+P61978__Q96MU7	P61978	Q96MU7	HNRNPK	YTHDC1	1	confirmed_positive	IntAct_positive	7	imex:IM-23318|pubmed:25416956	2	original_only
+Q7L311__Q9H213	Q7L311	Q9H213	ARMCX2	MAGEH1	0	curated_negative	Negatome_stringent	0		0	expanded
+O14776__Q9P2H0	O14776	Q9P2H0	TCERG1	CEP126	0	curated_negative	Negatome_stringent	0		0	expanded
+P61978__Q7Z2T5	P61978	Q7Z2T5	HNRNPK	Q7Z2T5	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P07910__P38919	P07910	P38919	HNRNPC	EIF4A3	1	confirmed_positive	IntAct_positive	2	pubmed:14730019	2	original_only
+P63244__Q04759	P63244	Q04759	RACK1	PRKCQ	0	curated_negative	Negatome_stringent	0		0	expanded
+Q07352__Q14671	Q07352	Q14671	ZFP36L1	PUM1	1	confirmed_positive	IntAct_positive	2	pubmed:36931259|imex:IM-29717	2	original_only
+O75175__Q9UHR5	O75175	Q9UHR5	CNOT3	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+Q92841__Q9H9Z2	Q92841	Q9H9Z2	DDX17	LIN28A	1	confirmed_positive	IntAct_positive	3	pubmed:34816099|imex:IM-29519	2	original_only
+Q16629__Q96MU7	Q16629	Q96MU7	SRSF7	YTHDC1	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P10747__Q9NZQ7	P10747	Q9NZQ7	CD28	CD274	0	curated_negative	Negatome_stringent	0		2	original_only
+Q00839__Q9NR30	Q00839	Q9NR30	HNRNPU	DDX21	1	confirmed_positive	IntAct_positive	3	pubmed:26496610|imex:IM-24272	2	original_only
+P14866__Q14103	P14866	Q14103	HNRNPL	HNRNPD	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P18848__Q92785	P18848	Q92785	ATF4	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+P51513__Q9UNW9	P51513	Q9UNW9	NOVA1	NOVA2	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P15531__Q00987	P15531	Q00987	NME1	MDM2	0	curated_negative	Negatome_stringent	0		0	expanded
+P23458__P37173	P23458	P37173	JAK1	TGFBR2	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q02763__Q9Y5C1	Q02763	Q9Y5C1	TEK	ANGPTL3	0	curated_negative	Negatome_stringent	0		0	expanded
+Q15116__Q9NZQ7	Q15116	Q9NZQ7	PDCD1	CD274	1	confirmed_positive	IntAct_positive	22	imex:IM-15733|pubmed:21982860	2	original_only
+O15169__Q15797	O15169	Q15797	AXIN1	SMAD1	0	curated_negative	Negatome_stringent	0		0	expanded
+O14776__P51693	O14776	P51693	TCERG1	APLP1	0	curated_negative	Negatome_stringent	0		0	expanded
+P51149__Q9UKG1	P51149	Q9UKG1	RAB7A	APPL1	0	curated_negative	Negatome_stringent	0		0	expanded
+P52597__P55795	P52597	P55795	HNRNPF	HNRNPH2	1	confirmed_positive	IntAct_positive	2	pubmed:26496610|imex:IM-24272	2	original_only
+P62879__Q92785	P62879	Q92785	GNB2	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+P18848__Q68DY1	P18848	Q68DY1	ATF4	ZNF626	0	curated_negative	Negatome_stringent	0		0	expanded
+P04141__P32927	P04141	P32927	CSF2	CSF2RB	1	confirmed_positive	IntAct_positive	2	imex:IM-11911|pubmed:18692472	2	original_only
+Q9H213__Q9P2H0	Q9H213	Q9P2H0	MAGEH1	CEP126	0	curated_negative	Negatome_stringent	0		0	expanded
+P07910__P17844	P07910	P17844	HNRNPC	DDX5	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P35637__Q92804	P35637	Q92804	FUS	TAF15	1	confirmed_positive	IntAct_positive	8	imex:IM-15364|pubmed:21988832	2	original_only
+P06703__P23297	P06703	P23297	S100A6	S100A1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q13571__Q6PIZ9	Q13571	Q6PIZ9	LAPTM5	TRAT1	0	curated_negative	Negatome_stringent	0		0	expanded
+P02751__P05121	P02751	P05121	FN1	SERPINE1	0	curated_negative	Negatome_stringent	0		2	original_only
+P26038__Q92558	P26038	Q92558	MSN	WASF1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q08211__Q9NR30	Q08211	Q9NR30	DHX9	DDX21	1	confirmed_positive	IntAct_positive	5	pubmed:15034300	2	original_only
+O75152__Q13247	O75152	Q13247	O75152	Q13247	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P35637__Q9UKA9	P35637	Q9UKA9	FUS	PTBP2	1	confirmed_positive	IntAct_positive	3	pubmed:32814053|imex:IM-28217|doi:10.1016/j.celrep.2020.108050	2	original_only
+P01100__P35452	P01100	P35452	FOS	HOXD12	0	curated_negative	Negatome_stringent	0		0	expanded
+Q01130__Q02040	Q01130	Q02040	SRSF2	AKAP17A	0	curated_negative	Negatome_stringent	0		1	original_anchored
+P17036__Q93096	P17036	Q93096	ZNF3	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+P15172__Q01105	P15172	Q01105	MYOD1	SET	0	curated_negative	Negatome_stringent	0		0	expanded
+P15311__P35240	P15311	P35240	EZR	NF2	0	curated_negative	Negatome_stringent	0		0	expanded
+Q09472__Q8NHW3	Q09472	Q8NHW3	EP300	MAFA	0	curated_negative	Negatome_stringent	0		0	expanded
+O75175__Q92730	O75175	Q92730	CNOT3	RND1	0	curated_negative	Negatome_stringent	0		0	expanded
+P31749__Q15831	P31749	Q15831	AKT1	STK11	1	confirmed_positive	IntAct_positive	2	imex:IM-21669|pubmed:24412244	2	original_only
+P31150__Q9H2S9	P31150	Q9H2S9	GDI1	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P31943__Q9H0Z9	P31943	Q9H0Z9	HNRNPH1	RBM38	1	confirmed_positive	IntAct_positive	3	pubmed:32296183|imex:IM-25472	2	original_only
+P11940__Q9NZI8	P11940	Q9NZI8	PABPC1	IGF2BP1	1	confirmed_positive	IntAct_positive	3	pubmed:19029303|imex:IM-25673	2	original_only
+Q15406__Q9Y618	Q15406	Q9Y618	NR6A1	NCOR2	0	curated_negative	Negatome_stringent	0		0	expanded
+P07910__P26196	P07910	P26196	HNRNPC	DDX6	1	confirmed_positive	IntAct_positive	2	imex:IM-29650|pubmed:26184334	2	original_only
+P48200__Q12926	P48200	Q12926	IREB2	ELAVL2	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P42226__Q08211	P42226	Q08211	STAT6	DHX9	0	curated_negative	Negatome_stringent	0		1	original_anchored
+Q08211__Q9UPY3	Q08211	Q9UPY3	DHX9	DICER1	1	confirmed_positive	IntAct_positive	2	imex:IM-26471|pubmed:21858095	2	original_only
+P07910__P14866	P07910	P14866	HNRNPC	HNRNPL	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P17844__Q08211	P17844	Q08211	DDX5	DHX9	1	confirmed_positive	IntAct_positive	2	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+Q8IX01__Q9H9Z2	Q8IX01	Q9H9Z2	SUGP2	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O00585__P48061	O00585	P48061	CCL21	CXCL12	1	confirmed_positive	IntAct_positive	2	imex:IM-26339|doi:10.1126/scitranslmed.aah6650|pubmed:28381538	2	original_only
+P17036__P62879	P17036	P62879	ZNF3	GNB2	0	curated_negative	Negatome_stringent	0		0	expanded
+P00533__P17844	P00533	P17844	EGFR	DDX5	1	confirmed_positive	IntAct_positive	2	pubmed:31980649|imex:IM-26434	2	original_only
+O43390__Q5VWX1	O43390	Q5VWX1	HNRNPR	KHDRBS2	1	confirmed_positive	IntAct_positive	3	imex:IM-23318|pubmed:25416956	2	original_only
+Q12926__Q14151	Q12926	Q14151	ELAVL2	Q14151	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P04626__Q01844	P04626	Q01844	ERBB2	EWSR1	1	confirmed_positive	IntAct_positive	3	pubmed:38884001|imex:IM-30532	2	original_only
+Q93096__Q9UHR5	Q93096	Q9UHR5	PTP4A1	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+P14625__P35222	P14625	P35222	HSP90B1	CTNNB1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q9H213__Q9UKY1	Q9H213	Q9UKY1	MAGEH1	ZHX1	0	curated_negative	Negatome_stringent	0		0	expanded
+P62491__Q8NEU8	P62491	Q8NEU8	RAB11A	APPL2	0	curated_negative	Negatome_stringent	0		0	expanded
+P05109__P06702	P05109	P06702	S100A8	S100A9	1	confirmed_positive	IntAct_positive	7	pubmed:9867828|imex:IM-20167	2	original_only
+O75400__Q16891	O75400	Q16891	PRPF40A	IMMT	0	curated_negative	Negatome_stringent	0		0	expanded
+Q68DY1__Q8TAU0	Q68DY1	Q8TAU0	ZNF626	NKX2-3	0	curated_negative	Negatome_stringent	0		0	expanded
+P18847__Q93096	P18847	Q93096	ATF3	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q15397__Q9H9Z2	Q15397	Q9H9Z2	PUM3	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P12645__P98066	P12645	P98066	BMP3	TNFAIP6	0	curated_negative	Negatome_stringent	0		0	expanded
+O95758__Q8IX01	O95758	Q8IX01	O95758	SUGP2	1	confirmed_positive	IntAct_positive	3	pubmed:22575643|mint:MINT-8330056	2	original_only
+P21246__Q9P2H0	P21246	Q9P2H0	PTN	CEP126	0	curated_negative	Negatome_stringent	0		0	expanded
+P01584__Q9NPH3	P01584	Q9NPH3	IL1B	IL1RAP	1	confirmed_positive	IntAct_positive	7	pubmed:20802483|imex:IM-17221	2	original_only
+P04637__Q15831	P04637	Q15831	TP53	STK11	1	confirmed_positive	IntAct_positive	3	pubmed:21317932|imex:IM-16557	2	original_only
+O75494__P26368	O75494	P26368	O75494	U2AF2	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q14653__Q9Y4K3	Q14653	Q9Y4K3	IRF3	TRAF6	0	curated_negative	Negatome_stringent	0		0	expanded
+P31150__Q92730	P31150	Q92730	GDI1	RND1	0	curated_negative	Negatome_stringent	0		0	expanded
+P35916__P49763	P35916	P49763	FLT4	PGF	0	curated_negative	Negatome_stringent	0		0	expanded
+Q14103__Q9NZI8	Q14103	Q9NZI8	HNRNPD	IGF2BP1	1	confirmed_positive	IntAct_positive	2	pubmed:19029303|imex:IM-25673	2	original_only
+O14776__Q7L311	O14776	Q7L311	TCERG1	ARMCX2	0	curated_negative	Negatome_stringent	0		0	expanded
+O75175__P62879	O75175	P62879	CNOT3	GNB2	0	curated_negative	Negatome_stringent	0		0	expanded
+P04003__P25445	P04003	P25445	C4BPA	FAS	0	curated_negative	Negatome_stringent	0		1	original_anchored
+Q13247__Q96MU7	Q13247	Q96MU7	Q13247	YTHDC1	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P11940__P35637	P11940	P35637	PABPC1	FUS	1	confirmed_positive	IntAct_positive	2	pubmed:27460707|imex:IM-27331	2	original_only
+O75400__Q9H213	O75400	Q9H213	PRPF40A	MAGEH1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q04206__Q08211	Q04206	Q08211	RELA	DHX9	1	confirmed_positive	IntAct_positive	5	pubmed:14743216|mint:MINT-5216883	2	original_only
+P14866__Q9NR30	P14866	Q9NR30	HNRNPL	DDX21	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+Q7L311__Q8N2W9	Q7L311	Q8N2W9	ARMCX2	PIAS4	0	curated_negative	Negatome_stringent	0		0	expanded
+P17036__Q8TAU0	P17036	Q8TAU0	ZNF3	NKX2-3	0	curated_negative	Negatome_stringent	0		0	expanded
+O60506__Q9NZI8	O60506	Q9NZI8	SYNCRIP	IGF2BP1	1	confirmed_positive	IntAct_positive	6	pubmed:19029303|imex:IM-25673	2	original_only
+O75152__Q12926	O75152	Q12926	O75152	ELAVL2	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O14776__P07196	O14776	P07196	TCERG1	NEFL	0	curated_negative	Negatome_stringent	0		0	expanded
+P21246__Q7L311	P21246	Q7L311	PTN	ARMCX2	0	curated_negative	Negatome_stringent	0		0	expanded
+P18847__Q92730	P18847	Q92730	ATF3	RND1	0	curated_negative	Negatome_stringent	0		0	expanded
+P06756__P37173	P06756	P37173	ITGAV	TGFBR2	1	confirmed_positive	IntAct_positive	3	pubmed:32814053|imex:IM-28217|doi:10.1016/j.celrep.2020.108050	2	original_only
+Q7L311__Q9UKY1	Q7L311	Q9UKY1	ARMCX2	ZHX1	0	curated_negative	Negatome_stringent	0		0	expanded
+P00533__P04626	P00533	P04626	EGFR	ERBB2	1	confirmed_positive	IntAct_positive	25	pubmed:15657067	2	original_only
+P07196__P21246	P07196	P21246	NEFL	PTN	0	curated_negative	Negatome_stringent	0		0	expanded
+P61587__Q8WU20	P61587	Q8WU20	RND3	FRS2	0	curated_negative	Negatome_stringent	0		0	expanded
+P14866__Q92804	P14866	Q92804	HNRNPL	TAF15	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P26196__Q9NR30	P26196	Q9NR30	DDX6	DDX21	1	confirmed_positive	IntAct_positive	5	imex:IM-29440|pubmed:35107372	2	original_only
+P36897__P37173	P36897	P37173	TGFBR1	TGFBR2	1	confirmed_positive	IntAct_positive	3	"pubmed:23868260|doi:""https://doi.org/10.1038/nature12345""|imex:IM-21258"	2	original_only
+P15692__P39060	P15692	P39060	VEGFA	COL18A1	0	curated_negative	Negatome_stringent	0		1	original_anchored
+O75525__P29597	O75525	P29597	KHDRBS3	TYK2	1	confirmed_positive	IntAct_positive	3	pubmed:32296183|imex:IM-25472	2	original_only
+P20338__P21731	P20338	P21731	RAB4A	TBXA2R	0	curated_negative	Negatome_stringent	0		0	expanded
+O60506__P07910	O60506	P07910	SYNCRIP	HNRNPC	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P07910__P35637	P07910	P35637	HNRNPC	FUS	1	confirmed_positive	IntAct_positive	6	pubmed:27460707|imex:IM-27331	2	original_only
+Q13243__Q13247	Q13243	Q13247	Q13243	Q13247	1	confirmed_positive	IntAct_positive	3	pubmed:unassigned1312	2	original_only
+P48729__Q9BQY9	P48729	Q9BQY9	CSNK1A1	DBNDD2	0	curated_negative	Negatome_stringent	0		0	expanded
+Q92730__Q9H2S9	Q92730	Q9H2S9	RND1	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P07910__Q14103	P07910	Q14103	HNRNPC	HNRNPD	1	confirmed_positive	IntAct_positive	4	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+O43559__P61587	O43559	P61587	FRS3	RND3	0	curated_negative	Negatome_stringent	0		0	expanded
+P42345__Q9NZQ7	P42345	Q9NZQ7	MTOR	CD274	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O60566__P08700	O60566	P08700	BUB1B	IL3	0	curated_negative	Negatome_stringent	0		0	expanded
+P14866__Q00839	P14866	Q00839	HNRNPL	HNRNPU	1	confirmed_positive	IntAct_positive	3	pubmed:26496610|imex:IM-24272	2	original_only
+P62879__Q8TAU0	P62879	Q8TAU0	GNB2	NKX2-3	0	curated_negative	Negatome_stringent	0		0	expanded
+P00533__P08581	P00533	P08581	EGFR	MET	1	confirmed_positive	IntAct_positive	8	pubmed:20624308|imex:IM-20517	2	original_only
+P26368__Q8IWZ8	P26368	Q8IWZ8	U2AF2	SUGP1	1	confirmed_positive	IntAct_positive	6	imex:IM-15364|pubmed:21988832	2	original_only
+Q00839__Q14103	Q00839	Q14103	HNRNPU	HNRNPD	1	confirmed_positive	IntAct_positive	6	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+O00571__P35637	O00571	P35637	DDX3X	FUS	1	confirmed_positive	IntAct_positive	7	pubmed:27460707|imex:IM-27331	2	original_only
+P17036__P18847	P17036	P18847	ZNF3	ATF3	0	curated_negative	Negatome_stringent	0		0	expanded
+P26196__Q9NZI8	P26196	Q9NZI8	DDX6	IGF2BP1	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P17036__P18848	P17036	P18848	ZNF3	ATF4	0	curated_negative	Negatome_stringent	0		0	expanded
+O15524__P04626	O15524	P04626	O15524	ERBB2	1	confirmed_positive	IntAct_positive	2	pubmed:16273093|imex:IM-14137|mint:MINT-5218056	2	original_only
+Q16891__Q9H213	Q16891	Q9H213	IMMT	MAGEH1	0	curated_negative	Negatome_stringent	0		0	expanded
+O75175__Q93096	O75175	Q93096	CNOT3	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+O00571__Q9H9Z2	O00571	Q9H9Z2	DDX3X	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:34816099|imex:IM-29519	2	original_only
+P35609__Q13418	P35609	Q13418	ACTN2	ILK	0	curated_negative	Negatome_stringent	0		0	expanded
+P17844__Q9H9Z2	P17844	Q9H9Z2	DDX5	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:34816099|imex:IM-29519	2	original_only
+P35637__Q92841	P35637	Q92841	FUS	DDX17	1	confirmed_positive	IntAct_positive	3	pubmed:27460707|imex:IM-27331	2	original_only
+O60506__Q00839	O60506	Q00839	SYNCRIP	HNRNPU	1	confirmed_positive	IntAct_positive	2	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+P62491__Q9UKG1	P62491	Q9UKG1	RAB11A	APPL1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q4G0J3__Q96MU7	Q4G0J3	Q96MU7	LARP7	YTHDC1	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q8TDR0__Q9BUZ4	Q8TDR0	Q9BUZ4	TRAF3IP1	TRAF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P17036__Q92785	P17036	Q92785	ZNF3	DPF2	0	curated_negative	Negatome_stringent	0		0	expanded
+O60674__P23458	O60674	P23458	JAK2	JAK1	1	confirmed_positive	IntAct_positive	4	imex:IM-24870|pubmed:26175413	2	original_only
+P00533__P35637	P00533	P35637	EGFR	FUS	1	confirmed_positive	IntAct_positive	4	pubmed:24780295|imex:IM-23589	2	original_only
+P04637__P17844	P04637	P17844	TP53	DDX5	1	confirmed_positive	IntAct_positive	11	pubmed:20818423|imex:IM-15776	2	original_only
+O00425__Q9Y6M1	O00425	Q9Y6M1	IGF2BP3	IGF2BP2	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P41273__Q07011	P41273	Q07011	TNFSF9	TNFRSF9	1	confirmed_positive	IntAct_positive	6	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P46527__Q92574	P46527	Q92574	CDKN1B	TSC1	0	curated_negative	Negatome_stringent	0		0	expanded
+P18848__Q93096	P18848	Q93096	ATF4	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+O43561__P19174	O43561	P19174	O43561	PLCG1	1	confirmed_positive	IntAct_positive	7	pubmed:16938345|imex:IM-19420	2	original_only
+P84022__Q96ST3	P84022	Q96ST3	SMAD3	SIN3A	0	curated_negative	Negatome_stringent	0		0	expanded
+P11940__Q9H9Z2	P11940	Q9H9Z2	PABPC1	LIN28A	1	confirmed_positive	IntAct_positive	4	doi:10.1016/j.celrep.2014.05.050|pubmed:24981860|imex:IM-26985	2	original_only
+P51693__Q8N2W9	P51693	Q8N2W9	APLP1	PIAS4	0	curated_negative	Negatome_stringent	0		0	expanded
+P26368__P61978	P26368	P61978	U2AF2	HNRNPK	1	confirmed_positive	IntAct_positive	2	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+O60812__O75152	O60812	O75152	O60812	O75152	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+P17036__Q9H2S9	P17036	Q9H2S9	ZNF3	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P18848__Q8TAU0	P18848	Q8TAU0	ATF4	NKX2-3	0	curated_negative	Negatome_stringent	0		0	expanded
+Q4G0J3__Q8N5P1	Q4G0J3	Q8N5P1	LARP7	Q8N5P1	1	confirmed_positive	IntAct_positive	4	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O75152__P26196	O75152	P26196	O75152	DDX6	1	confirmed_positive	IntAct_positive	2	imex:IM-30059|pubmed:39251607	2	original_only
+P18847__P62879	P18847	P62879	ATF3	GNB2	0	curated_negative	Negatome_stringent	0		0	expanded
+O75525__P61978	O75525	P61978	KHDRBS3	HNRNPK	1	confirmed_positive	IntAct_positive	5	pubmed:16189514|imex:IM-16520|mint:MINT-5217968	2	original_only
+Q8IUI8__Q99613	Q8IUI8	Q99613	CRLF3	EIF3C	0	curated_negative	Negatome_stringent	0		0	expanded
+P12318__P31994	P12318	P31994	FCGR2A	FCGR2B	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O60260__P56524	O60260	P56524	PRKN	HDAC4	0	curated_negative	Negatome_stringent	0		0	expanded
+P01589__P14784	P01589	P14784	IL2RA	IL2RB	0	curated_negative	Negatome_stringent	0		0	expanded
+Q13247__Q8WXA9	Q13247	Q8WXA9	Q13247	Q8WXA9	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q07352__Q9NZI8	Q07352	Q9NZI8	ZFP36L1	IGF2BP1	1	confirmed_positive	IntAct_positive	2	pubmed:36931259|imex:IM-29717	2	original_only
+P04637__Q92841	P04637	Q92841	TP53	DDX17	1	confirmed_positive	IntAct_positive	3	pubmed:15660129	2	original_only
+P63244__Q08493	P63244	Q08493	RACK1	PDE4C	0	curated_negative	Negatome_stringent	0		0	expanded
+O60506__Q9UPY3	O60506	Q9UPY3	SYNCRIP	DICER1	1	confirmed_positive	IntAct_positive	2	pubmed:26496610|imex:IM-24272	2	original_only
+O14776__Q9H213	O14776	Q9H213	TCERG1	MAGEH1	0	curated_negative	Negatome_stringent	0		0	expanded
+P31269__P84022	P31269	P84022	HOXA9	SMAD3	0	curated_negative	Negatome_stringent	0		0	expanded
+P18847__Q8TAU0	P18847	Q8TAU0	ATF3	NKX2-3	0	curated_negative	Negatome_stringent	0		0	expanded
+O75175__Q8TAU0	O75175	Q8TAU0	CNOT3	NKX2-3	0	curated_negative	Negatome_stringent	0		0	expanded
+P07910__Q92879	P07910	Q92879	HNRNPC	CELF1	1	confirmed_positive	IntAct_positive	2	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+Q3MIR4__Q9NTI2	Q3MIR4	Q9NTI2	TMEM30B	ATP8A2	0	curated_negative	Negatome_stringent	0		0	expanded
+O75525__Q5VWX1	O75525	Q5VWX1	KHDRBS3	KHDRBS2	1	confirmed_positive	IntAct_positive	8	pubmed:16189514|imex:IM-16520|mint:MINT-5217968	2	original_only
+P31749__Q15116	P31749	Q15116	AKT1	PDCD1	1	confirmed_positive	IntAct_positive	2	pubmed:35512704|imex:IM-29493|doi:10.1016/j.cell.2022.04.014	2	original_only
+Q9BX46__Q9H0Z9	Q9BX46	Q9H0Z9	Q9BX46	RBM38	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O43390__Q4G0J3	O43390	Q4G0J3	HNRNPR	LARP7	1	confirmed_positive	IntAct_positive	2	imex:IM-26376|pubmed:18281698	2	original_only
+Q8WXA9__Q9BRL6	Q8WXA9	Q9BRL6	Q8WXA9	SRSF8	1	confirmed_positive	IntAct_positive	2	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q15633__Q9UPY3	Q15633	Q9UPY3	TARBP2	DICER1	1	confirmed_positive	IntAct_positive	30	pubmed:16424907|imex:IM-11083|mint:MINT-5218253	2	original_only
+P12645__P36894	P12645	P36894	BMP3	BMPR1A	0	curated_negative	Negatome_stringent	0		0	expanded
+P31269__Q15796	P31269	Q15796	HOXA9	SMAD2	0	curated_negative	Negatome_stringent	0		0	expanded
+O75400__P21246	O75400	P21246	PRPF40A	PTN	0	curated_negative	Negatome_stringent	0		0	expanded
+P29597__P61978	P29597	P61978	TYK2	HNRNPK	1	confirmed_positive	IntAct_positive	7	imex:IM-23318|pubmed:25416956	2	original_only
+O75534__P04626	O75534	P04626	CSDE1	ERBB2	1	confirmed_positive	IntAct_positive	2	pubmed:31980649|imex:IM-26434	2	original_only
+Q4G0J3__Q9NR30	Q4G0J3	Q9NR30	LARP7	DDX21	1	confirmed_positive	IntAct_positive	4	pubmed:25470060|doi:10.1038/nature13923|imex:IM-24398	2	original_only
+P62873__Q08499	P62873	Q08499	GNB1	PDE4D	0	curated_negative	Negatome_stringent	0		0	expanded
+Q92945__Q9UPY3	Q92945	Q9UPY3	KHSRP	DICER1	1	confirmed_positive	IntAct_positive	4	pubmed:19458619|doi:10.1038/nature08025|imex:IM-17846	2	original_only
+Q08211__Q86U42	Q08211	Q86U42	DHX9	PABPN1	1	confirmed_positive	IntAct_positive	2	pubmed:23986595|imex:IM-26040	2	original_only
+O75494__Q9H9Z2	O75494	Q9H9Z2	O75494	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+O43353__P57730	O43353	P57730	RIPK2	CARD18	0	curated_negative	Negatome_stringent	0		0	expanded
+O75152__Q13838	O75152	Q13838	O75152	DDX39B	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q01844__Q5VWX1	Q01844	Q5VWX1	EWSR1	KHDRBS2	1	confirmed_positive	IntAct_positive	2	pubmed:16189514|imex:IM-16520|mint:MINT-5217968	2	original_only
+O95758__Q8IYB3	O95758	Q8IYB3	O95758	SRRM1	1	confirmed_positive	IntAct_positive	2	pubmed:22575643|mint:MINT-8330056	2	original_only
+Q00839__Q92804	Q00839	Q92804	HNRNPU	TAF15	1	confirmed_positive	IntAct_positive	2	pubmed:30021884|imex:IM-26653|doi:10.1074/mcp.ra118.000924	2	original_only
+O75152__Q9NR30	O75152	Q9NR30	O75152	DDX21	1	confirmed_positive	IntAct_positive	2	pubmed:35271311|imex:IM-30001	2	original_only
+P08069__P08133	P08069	P08133	IGF1R	ANXA6	0	curated_negative	Negatome_stringent	0		0	expanded
+P20338__Q8NEU8	P20338	Q8NEU8	RAB4A	APPL2	0	curated_negative	Negatome_stringent	0		0	expanded
+P35637__P61978	P35637	P61978	FUS	HNRNPK	1	confirmed_positive	IntAct_positive	2	pubmed:27460707|imex:IM-27331	2	original_only
+P18848__P31150	P18848	P31150	ATF4	GDI1	0	curated_negative	Negatome_stringent	0		0	expanded
+O75494__Q07955	O75494	Q07955	O75494	SRSF1	1	confirmed_positive	IntAct_positive	3	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+P14866__Q9H9Z2	P14866	Q9H9Z2	HNRNPL	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:34816099|imex:IM-29519	2	original_only
+Q07955__Q9H9Z2	Q07955	Q9H9Z2	SRSF1	LIN28A	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q15797__Q9UPN9	Q15797	Q9UPN9	SMAD1	TRIM33	0	curated_negative	Negatome_stringent	0		0	expanded
+P18847__P31150	P18847	P31150	ATF3	GDI1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q4G0J3__Q8WXF0	Q4G0J3	Q8WXF0	LARP7	Q8WXF0	1	confirmed_positive	IntAct_positive	2	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q15397__Q8WYQ5	Q15397	Q8WYQ5	PUM3	DGCR8	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P26368__Q07955	P26368	Q07955	U2AF2	SRSF1	1	confirmed_positive	IntAct_positive	5	pubmed:16189514|imex:IM-16520|mint:MINT-5217968	2	original_only
+P07196__Q9H213	P07196	Q9H213	NEFL	MAGEH1	0	curated_negative	Negatome_stringent	0		0	expanded
+P08581__P14210	P08581	P14210	MET	HGF	1	confirmed_positive	IntAct_positive	12	pubmed:15167892	2	original_only
+Q92730__Q9NQX6	Q92730	Q9NQX6	RND1	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+Q8N5P1__Q9NXG2	Q8N5P1	Q9NXG2	Q8N5P1	THUMPD1	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q9BZI7__Q9HAU5	Q9BZI7	Q9HAU5	UPF3B	UPF2	1	confirmed_positive	IntAct_positive	16	mint:MINT-5216341|pubmed:12718880	2	original_only
+Q68DY1__Q9UHR5	Q68DY1	Q9UHR5	ZNF626	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+P31749__P42345	P31749	P42345	AKT1	MTOR	1	confirmed_positive	IntAct_positive	6	pubmed:11438723|mint:MINT-5214238	2	original_only
+O75400__Q7L311	O75400	Q7L311	PRPF40A	ARMCX2	0	curated_negative	Negatome_stringent	0		0	expanded
+Q8WXA9__Q9H9Z2	Q8WXA9	Q9H9Z2	Q8WXA9	LIN28A	1	confirmed_positive	IntAct_positive	3	pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011	2	original_only
+Q12778__Q92574	Q12778	Q92574	FOXO1	TSC1	0	curated_negative	Negatome_stringent	0		0	expanded
+O15169__Q99717	O15169	Q99717	AXIN1	SMAD5	0	curated_negative	Negatome_stringent	0		0	expanded
+Q12926__Q8TB72	Q12926	Q8TB72	ELAVL2	PUM2	1	confirmed_positive	IntAct_positive	4	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P08621__Q4G0J3	P08621	Q4G0J3	SNRNP70	LARP7	1	confirmed_positive	IntAct_positive	5	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P31150__Q9NQX6	P31150	Q9NQX6	GDI1	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+O60683__Q92968	O60683	Q92968	PEX10	PEX13	0	curated_negative	Negatome_stringent	0		0	expanded
+Q92785__Q9H2S9	Q92785	Q9H2S9	DPF2	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+P04626__P23458	P04626	P23458	ERBB2	JAK1	1	confirmed_positive	IntAct_positive	3	pubmed:16273093|imex:IM-14137|mint:MINT-5218056	2	original_only
+P20338__Q9UKG1	P20338	Q9UKG1	RAB4A	APPL1	0	curated_negative	Negatome_stringent	0		0	expanded
+P62879__Q93096	P62879	Q93096	GNB2	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+P62879__Q6Y2X3	P62879	Q6Y2X3	GNB2	DNAJC14	0	curated_negative	Negatome_stringent	0		0	expanded
+P31150__Q93096	P31150	Q93096	GDI1	PTP4A1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q9H2S9__Q9UHR5	Q9H2S9	Q9UHR5	IKZF4	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+O00425__Q9NZI8	O00425	Q9NZI8	IGF2BP3	IGF2BP1	1	confirmed_positive	IntAct_positive	4	pubmed:19029303|imex:IM-25673	2	original_only
+O14776__O75400	O14776	O75400	TCERG1	PRPF40A	0	curated_negative	Negatome_stringent	0		0	expanded
+Q93096__Q9NQX6	Q93096	Q9NQX6	PTP4A1	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+P31943__Q92841	P31943	Q92841	HNRNPH1	DDX17	1	confirmed_positive	IntAct_positive	3	pubmed:32296183|imex:IM-25472	2	original_only
+P51572__Q07812	P51572	Q07812	BCAP31	BAX	0	curated_negative	Negatome_stringent	0		0	expanded
+Q14671__Q8N2M8	Q14671	Q8N2M8	PUM1	Q8N2M8	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q00839__Q08211	Q00839	Q08211	HNRNPU	DHX9	1	confirmed_positive	IntAct_positive	3	pubmed:21849455|imex:IM-25860	2	original_only
+O75360__Q04724	O75360	Q04724	PROP1	TLE1	0	curated_negative	Negatome_stringent	0		0	expanded
+P04150__P22087	P04150	P22087	NR3C1	FBL	0	curated_negative	Negatome_stringent	0		0	expanded
+P08581__P35968	P08581	P35968	MET	KDR	1	confirmed_positive	IntAct_positive	3	pubmed:22789536|imex:IM-17397	2	original_only
+Q92785__Q9UHR5	Q92785	Q9UHR5	DPF2	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+P18848__Q92730	P18848	Q92730	ATF4	RND1	0	curated_negative	Negatome_stringent	0		0	expanded
+P31150__Q68DY1	P31150	Q68DY1	GDI1	ZNF626	0	curated_negative	Negatome_stringent	0		0	expanded
+P38919__Q9BZI7	P38919	Q9BZI7	EIF4A3	UPF3B	1	confirmed_positive	IntAct_positive	11	pubmed:15361857	2	original_only
+O00425__Q9H9Z2	O00425	Q9H9Z2	IGF2BP3	LIN28A	1	confirmed_positive	IntAct_positive	3	doi:10.1016/j.celrep.2014.05.050|pubmed:24981860|imex:IM-26985	2	original_only
+P18847__Q9H2S9	P18847	Q9H2S9	ATF3	IKZF4	0	curated_negative	Negatome_stringent	0		0	expanded
+Q10570__Q9NV88	Q10570	Q9NV88	CPSF1	INTS9	0	curated_negative	Negatome_stringent	0		0	expanded
+P29597__Q5VWX1	P29597	Q5VWX1	TYK2	KHDRBS2	1	confirmed_positive	IntAct_positive	7	mint:MINT-8153045|pubmed:21516116|imex:IM-15361|mint:yu-naturemeth	2	original_only
+P05412__Q14653	P05412	Q14653	JUN	IRF3	0	curated_negative	Negatome_stringent	0		0	expanded
+Q08211__Q9NZI8	Q08211	Q9NZI8	DHX9	IGF2BP1	1	confirmed_positive	IntAct_positive	8	pubmed:19029303|imex:IM-25673	2	original_only
+P17844__Q92841	P17844	Q92841	DDX5	DDX17	1	confirmed_positive	IntAct_positive	8	pubmed:22365833|imex:IM-16179|mint:MINT-8293266|doi:10.1016/j.molcel.2011.12.034	2	original_only
+Q15717__Q9NZI8	Q15717	Q9NZI8	ELAVL1	IGF2BP1	1	confirmed_positive	IntAct_positive	5	pubmed:19029303|imex:IM-25673	2	original_only
+O60716__P25054	O60716	P25054	CTNND1	APC	0	curated_negative	Negatome_stringent	0		0	expanded
+Q92730__Q9UHR5	Q92730	Q9UHR5	RND1	SAP30BP	0	curated_negative	Negatome_stringent	0		0	expanded
+Q9P2H0__Q9UKY1	Q9P2H0	Q9UKY1	CEP126	ZHX1	0	curated_negative	Negatome_stringent	0		0	expanded
+P07910__Q9NR30	P07910	Q9NR30	HNRNPC	DDX21	1	confirmed_positive	IntAct_positive	5	pubmed:15034300	2	original_only
+P17036__Q68DY1	P17036	Q68DY1	ZNF3	ZNF626	0	curated_negative	Negatome_stringent	0		0	expanded
+P04626__Q00839	P04626	Q00839	ERBB2	HNRNPU	1	confirmed_positive	IntAct_positive	3	pubmed:38884001|imex:IM-30532	2	original_only
+P04637__P63244	P04637	P63244	TP53	RACK1	0	curated_negative	Negatome_stringent	0		1	original_anchored
+P28360__Q04724	P28360	Q04724	MSX1	TLE1	0	curated_negative	Negatome_stringent	0		0	expanded
+Q12926__Q14671	Q12926	Q14671	ELAVL2	PUM1	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O75494__P08621	O75494	P08621	O75494	SNRNP70	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+O00463__Q8TDR0	O00463	Q8TDR0	TRAF5	TRAF3IP1	0	curated_negative	Negatome_stringent	0		0	expanded
+P42229__Q8TAE8	P42229	Q8TAE8	STAT5A	GADD45GIP1	0	curated_negative	Negatome_stringent	0		0	expanded
+P29460__Q9NPF7	P29460	Q9NPF7	IL12B	IL23A	1	confirmed_positive	IntAct_positive	6	pubmed:11114383|imex:IM-20397	2	original_only
+P10155__Q12926	P10155	Q12926	P10155	ELAVL2	1	confirmed_positive	IntAct_positive	5	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+Q12926__Q9NZI8	Q12926	Q9NZI8	ELAVL2	IGF2BP1	1	confirmed_positive	IntAct_positive	4	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P18847__Q9NQX6	P18847	Q9NQX6	ATF3	ZNF331	0	curated_negative	Negatome_stringent	0		0	expanded
+O60716__P14923	O60716	P14923	CTNND1	JUP	0	curated_negative	Negatome_stringent	0		0	expanded
+P61978__Q15415	P61978	Q15415	HNRNPK	Q15415	1	confirmed_positive	IntAct_positive	7	mint:MINT-8153045|pubmed:21516116|imex:IM-15361|mint:yu-naturemeth	2	original_only
+Q16254__Q56P03	Q16254	Q56P03	E2F4	EAPP	0	curated_negative	Negatome_stringent	0		0	expanded
+P09429__Q00839	P09429	Q00839	HMGB1	HNRNPU	1	confirmed_positive	IntAct_positive	3	pubmed:29721183|imex:IM-27687	2	original_only
+P08621__Q02040	P08621	Q02040	SNRNP70	AKAP17A	0	curated_negative	Negatome_stringent	0		1	original_anchored
+P26368__Q8N2M8	P26368	Q8N2M8	U2AF2	Q8N2M8	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P08581__P19174	P08581	P19174	MET	PLCG1	1	confirmed_positive	IntAct_positive	10	pubmed:24728074|imex:IM-22269	2	original_only
+P08069__Q92990	P08069	Q92990	IGF1R	GLMN	0	curated_negative	Negatome_stringent	0		0	expanded
+P51693__Q9UKY1	P51693	Q9UKY1	APLP1	ZHX1	0	curated_negative	Negatome_stringent	0		0	expanded
+P08621__Q8WXF0	P08621	Q8WXF0	SNRNP70	Q8WXF0	1	confirmed_positive	IntAct_positive	3	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P27815__P63244	P27815	P63244	PDE4A	RACK1	0	curated_negative	Negatome_stringent	0		0	expanded
+P08621__Q07955	P08621	Q07955	SNRNP70	SRSF1	1	confirmed_positive	IntAct_positive	6	pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778	2	original_only
+P14866__P61978	P14866	P61978	HNRNPL	HNRNPK	1	confirmed_positive	IntAct_positive	6	imex:IM-28753|pubmed:33174841	2	original_only
